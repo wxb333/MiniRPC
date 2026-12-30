@@ -1,0 +1,22 @@
+# Build outputs, caches and fetched dependencies are never committed.
+/build/
+/build-*/
+!/scripts/build*.sh
+/.build/
+/.deps/
+/.cache/
+/.tmp/
+/third_party/
+/tools/
+/var/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.log
+__pycache__/
+*.pyc
+compile_commands.json
+.cache/
+CMakeUserPresets.json

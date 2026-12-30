@@ -1,0 +1,23 @@
+{
+  "host": "127.0.0.1",
+  "port": 51100,
+  "connections": 1,
+  "concurrency": 8,
+  "server_workers": 4,
+  "message_bytes": 64,
+  "timeout_ms": 3000,
+  "warmup_requests": 20,
+  "requested_requests": 5000,
+  "requested_duration_ms": 0,
+  "success": 5000,
+  "failures": 0,
+  "timeouts": 0,
+  "measure_seconds": 0.581085,
+  "success_qps": 8604.591592,
+  "latency_scope": "successful calls; submit-to-future-ready on the waiting benchmark thread",
+  "avg_success_ms": 0.890156,
+  "p50_success_ms": 0.760939,
+  "p95_success_ms": 1.596463,
+  "p99_success_ms": 2.651282,
+  "success_sample_count": 5000
+}

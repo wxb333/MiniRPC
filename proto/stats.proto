@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package minirpc;
+
+service StatsService {
+  rpc Summary(SummaryRequest) returns (SummaryReply);
+}
+
+message SummaryRequest {
+  repeated int64 values = 1;
+}
+
+message SummaryReply {
+  uint32 count = 1;
+  int64 min = 2;
+  int64 max = 3;
+  int64 sum = 4;
+  double mean = 5;
+  string instance_id = 6;
+}

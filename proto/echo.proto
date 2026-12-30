@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package minirpc;
+
+import "minirpc.proto";
+
+service EchoService {
+  rpc Echo(EchoRequest) returns (EchoReply);
+}
+
+message EchoRequest {
+  string message = 1;
+  // Test-only controls. They never block the Muduo I/O thread: the delay is
+  // executed by a business worker and the exception is thrown by the handler.
+  uint32 delay_ms = 2;
+  RpcStatusCode injected_error = 3;
+}
+
+message EchoReply {
+  string message = 1;
+  string instance_id = 2;
+}
